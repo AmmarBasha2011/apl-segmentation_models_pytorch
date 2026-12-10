@@ -3,7 +3,7 @@
  "package": "segmentation_models_pytorch",
  "version": "1.0.0",
  "title": "مكتبة segmentation_models_pytorch للغة APL",
- "description": "مكتبة segmentation_models_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة segmentation_models_pytorch.",
+ "description": "نماذج تجزئة الصور بأسماء عربية: الشبكات الجاهزة والرؤوس.",
  "entry": "segmentation_models_pytorch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
